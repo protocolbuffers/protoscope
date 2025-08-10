@@ -1,6 +1,6 @@
 # Protoscope
 
-*Protobuf + Rotoscope*
+*Protobuf + Protoscope*
 
 Protoscope is a simple, human-editable language for representing and emitting
 the
